@@ -3,7 +3,8 @@
 An Embodied AI robotics project built **from scratch in PyTorch** that maps raw RGB visual observations and natural language instructions directly to continuous 4-DoF robotic arm control actions in a 3D physics simulator (`MuJoCo` / `Gymnasium-Robotics`).
 
 ## Live Telemetry & Action Demo
-https://github.com
+![VLA Robot Demo](robot_demo.gif)
+
 
 *(Note: After uploading `robot_demo.mp4` to your repo, drag and drop it directly into this README editor on GitHub to auto-embed the video player!)*
 
