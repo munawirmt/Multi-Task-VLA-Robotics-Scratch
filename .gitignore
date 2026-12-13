@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.npz
+step1_test_sim.py
+step2_collect_data.py
+step3_train_vla.py
+step4_run_ai_robot.py
+vla_robot_brain.pth
+training_loss.png
